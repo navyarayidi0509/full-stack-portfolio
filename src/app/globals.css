@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* Enable smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Base body styles */
+body {
+  @apply bg-black text-white font-sans;
+}
+
+/* Footer */
+.footer {
+  @apply mt-16 py-8 border-t border-gray-800 bg-black;
+}
+
+.footer-content {
+  @apply max-w-5xl mx-auto flex justify-between items-center text-sm text-gray-400;
+}
+
+.footer-links a {
+  @apply ml-4 text-white font-medium hover:underline;
+}
